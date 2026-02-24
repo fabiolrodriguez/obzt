@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://b08pan3r7g4tx"]
+
+[ext_resource type="PackedScene" uid="uid://dowvq0jf8502m" path="res://scenes/main/Player.tscn" id="1_hyk8p"]
+
+[node name="Main" type="Node2D" unique_id=1666473776]
+
+[node name="Player" parent="." unique_id=44146186 instance=ExtResource("1_hyk8p")]
+
+[node name="EnemyContainer" type="Node2D" parent="." unique_id=1243129645]
+
+[node name="ProjectileContainer" type="Node2D" parent="." unique_id=512763955]
+
+[node name="SpawnManager" type="Node2D" parent="." unique_id=336253463]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=196781431]
+
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=1291631402]
+offset_right = 40.0
+offset_bottom = 23.0

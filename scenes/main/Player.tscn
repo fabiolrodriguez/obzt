@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://dowvq0jf8502m"]
+
+[node name="Player" type="CharacterBody2D" unique_id=44146186]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1162019002]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=395410797]
